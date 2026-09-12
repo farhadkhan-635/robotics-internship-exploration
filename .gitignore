@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated media files from running scripts
+*.avi
+*.mp4
+photo_*.jpg
+test_*.mp4
+drone_video.avi
